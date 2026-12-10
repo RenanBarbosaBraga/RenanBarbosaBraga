@@ -7,10 +7,10 @@ Desenvolvo em **Python**, com foco em back-end: APIs REST com FastAPI, autentica
 | Projeto | O que é | Tecnologias |
 | --- | --- | --- |
 | [**StackFlow**](https://github.com/RenanBarbosaBraga/StackFlow) | API de gestão de estoque com cadastro de empresas, JWT e refresh tokens com rotação | FastAPI · PostgreSQL · SQLAlchemy · Alembic |
+| [**Delivery-Pizzaria**](https://github.com/RenanBarbosaBraga/Delivery-Pizzaria) | API de delivery com usuários, autenticação e pedidos | FastAPI · SQLAlchemy |
 | [**Legacy of Twilight**](https://github.com/RenanBarbosaBraga/Legacy-Of-Twilight) | RPG de fantasia com sistema de combate, níveis, áudio e saves | Python · Pygame · POO |
 | [**Brasa Training Club**](https://github.com/RenanBarbosaBraga/BrasaTrainingClub) | Landing Page responsiva para academia fictítcia, com agendamento via WhatsApp — [ver ao vivo](https://renanbarbosabraga.github.io/BrasaTrainingClub/) | HTML · CSS · JavaScript |
-| [**PyCalc**](https://github.com/RenanBarbosaBraga/PyCalc) | Calculadora desktop com interface própria e tema escuro | Python · PySide6 |
-| [**Delivery-Pizzaria**](https://github.com/RenanBarbosaBraga/Delivery-Pizzaria) | API de delivery com usuários, autenticação e pedidos | FastAPI · SQLAlchemy |
+| [**PyCalc**](https://github.com/RenanBarbosaBraga/PyCalc) | Calculadora desktop para desenvolvimento de interafaces gráficas | Python · PySide6 |
 
 ### Tecnologias
 
